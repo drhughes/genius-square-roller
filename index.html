@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Roll 6 dice with this PWA">
+    <meta name="theme-color" content="#2c3e50">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" sizes="192x192" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%232c3e50' width='192' height='192'/><text x='96' y='140' font-size='100' fill='white' text-anchor='middle' font-weight='bold'>🎲</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%232c3e50' width='192' height='192'/><text x='96' y='140' font-size='100' fill='white' text-anchor='middle' font-weight='bold'>🎲</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <title>Dice Roller - PWA</title>
+</head>
+<body>
+    <div class="container">
+        <h1>🎲 Genius Square Roller</h1>
+        
+        <div class="dice-container">
+            <div class="die" id="die1">0</div>
+            <div class="die" id="die2">0</div>
+            <div class="die" id="die3">0</div>
+            <div class="die" id="die4">0</div>
+            <div class="die" id="die5">0</div>
+            <div class="die" id="die6">0</div>
+            <div class="die" id="die7">0</div>
+        </div>
+
+        <div class="info">
+            <p>Total: <span id="total">0</span></p>
+        </div>
+
+        <div class="button-group">
+            <button id="rollBtn" class="btn btn-primary">Roll Dice</button>
+            <button id="clearBtn" class="btn btn-secondary">Clear</button>
+        </div>
+
+        <div class="history">
+            <h2>Roll History</h2>
+            <ul id="historyList"></ul>
+        </div>
+
+        <div class="install-prompt" id="installPrompt">
+            <p>Install this app for quick access</p>
+            <button id="installBtn" class="btn btn-small">Install</button>
+            <button id="dismissBtn" class="btn btn-small btn-secondary">Dismiss</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
