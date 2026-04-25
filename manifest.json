@@ -1,7 +1,7 @@
 {
     "name": "Dice Roller",
     "short_name": "Roller",
-    "description": "A simple PWA to roll 6 dice",
+    "description": "A simple PWA to roll dice",
     "start_url": "/",
     "scope": "/",
     "display": "standalone",

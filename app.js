@@ -49,7 +49,6 @@ const customDice = [
 
 // Dice Rolling Logic
 const dice = Array.from({ length: 7 }, (_, i) => document.getElementById(`die${i + 1}`));
-const totalEl = document.getElementById('total');
 const rollBtn = document.getElementById('rollBtn');
 const clearBtn = document.getElementById('clearBtn');
 const historyList = document.getElementById('historyList');
@@ -104,7 +103,7 @@ function updateHistory() {
 }
 
 function clearDice() {
-    dice.forEach(die => die.textContent = '0');
+    dice.forEach(die => die.textContent = '?');
 }
 
 rollBtn.addEventListener('click', rollDice);
